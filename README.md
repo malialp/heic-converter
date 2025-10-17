@@ -19,12 +19,14 @@ A simple Python script that converts HEIC image files to PNG format while preser
 ## Installation
 
 1. Clone this repository:
+
 ```bash
-git clone <repository-url>
+git clone https://github.com/malialp/heic-converter
 cd heic_converter
 ```
 
 2. Create a virtual environment (recommended):
+
 ```bash
 python -m venv venv
 venv\Scripts\activate  # On Windows
@@ -33,14 +35,16 @@ source venv/bin/activate  # On Linux/Mac
 ```
 
 3. Install required packages:
+
 ```bash
-pip install pillow pillow-heif
+pip install -r requirements.txt
 ```
 
 ## Usage
 
 1. Place your HEIC files in the `input` folder
 2. Run the script:
+
 ```bash
 python main.py
 ```
@@ -65,7 +69,3 @@ The script uses the `pillow-heif` library to open HEIC files and converts them t
 - **ICC profiles**: Color space information
 - **XMP metadata**: Additional metadata from Adobe applications
 - **Image orientation**: Automatically rotates images based on EXIF orientation data
-
-## License
-
-This project is open source and available under the MIT License.
